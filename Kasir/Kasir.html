@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mesin Kasir HTML & CSS</title>
+    <link rel="stylesheet" href="Kasir.css">
+</head>
+<body>
+
+    <div class="kasir-container">
+        <div class="kasir-header">
+            <h2>TOKO MAJU JAYA</h2>
+        </div>
+
+        <!-- Form Input Barang -->
+        <form id="form-barang" class="form-input">
+            <input type="text" id="input-nama" placeholder="Nama Barang (misal: Kopi)">
+            <div class="input-grup-bawah">
+                <input type="number" id="input-harga" placeholder="Harga (Rp)" min="0">
+                <input type="number" id="input-qty" placeholder="Qty" value="1" min="1">
+                <button type="submit" class="btn-tambah">+ Tambah</button>
+            </div>
+        </form>
+
+        <!-- Daftar Barang (Sudah ada data-* dan tombol hapus asli) -->
+        <ul id="daftar-barang" class="daftar-barang">
+            <p class="kosong">Belum Ada Barang</p>
+            
+        </ul>
+
+        <!-- Ringkasan Pembayaran -->
+        <div class="ringkasan-bayar">
+            <div class="baris-ringkasan">
+                <span>Total Barang di Daftar:</span>
+                <span id="total-semua-barang">4 item</span>
+            </div>
+            <div class="baris-ringkasan">
+                <span>Barang Dibayar (Dicentang):</span>
+                <span id="jumlah-dibayar">0 item</span>
+            </div>
+            <div class="baris-total">
+                <span>Total Bayar:</span>
+                <span id="total-harga">Rp 0</span>
+            </div>
+        </div>
+
+        <button type="button" id="btn-bayar" class="btn-bayar">Proses Pembayaran</button>
+    </div>
+
+</body>
+<script src="Kasir.js"></script>
+</html>
